@@ -1,4 +1,5 @@
 {
+  "id": "./",
   "name": "2013 CCW Misfit Gen 1 Wiring Schematic",
   "short_name": "Misfit Wiring",
   "description": "Interactive layered wiring schematic, pinouts & connector guide for the 2013 Cleveland CycleWerks Misfit Gen 1 (167FMM-M).",
@@ -10,16 +11,22 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%230f172a%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22464%22%20height%3D%22464%22%20rx%3D%2292%22%20fill%3D%22none%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%2218%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M286%2076L122%20284h122l-22%20152%20168-208H268l18-152z%22%20fill%3D%22%23f59e0b%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%22256%22%20y%3D%22458%22%20text-anchor%3D%22middle%22%20fill%3D%22%23e2e8f0%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2244%22%3E167FMM%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%0A%20%20%20%20%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%230f172a%22%2F%3E%0A%20%20%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%2224%22%20width%3D%22464%22%20height%3D%22464%22%20rx%3D%2292%22%20fill%3D%22none%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%2218%22%2F%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M286%2076L122%20284h122l-22%20152%20168-208H268l18-152z%22%20fill%3D%22%23f59e0b%22%2F%3E%0A%20%20%20%20%20%20%3Ctext%20x%3D%22256%22%20y%3D%22458%22%20text-anchor%3D%22middle%22%20fill%3D%22%23e2e8f0%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2244%22%3E167FMM%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

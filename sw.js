@@ -1,6 +1,12 @@
 // 2013 CCW Misfit Gen 1 Wiring Schematic — Offline Service Worker (sw.js)
-const CACHE_NAME = 'misfit-wiring-v1';
-const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest'];
+const CACHE_NAME = 'misfit-wiring-v2';
+const CORE_ASSETS = [
+  './',
+  './index.html',
+  './manifest.webmanifest',
+  './icon-192.png',
+  './icon-512.png'
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
